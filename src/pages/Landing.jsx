@@ -73,11 +73,16 @@ export default function Landing() {
           </div>
 
             {/* The clock sits beside the statement, where the run of words used
-                to be: four figures on rules with their units beneath. */}
-            <div className="manifest-clock">
-              <span className="manifest-clock__label">{t('opencall.deadlineLabel')}</span>
-              <Countdown />
-            </div>
+                to be: four figures on rules with their units beneath. It counts
+                down to the submission deadline, so it only belongs here while the
+                open call is actually accepting applications - once closed, the
+                deadline is moot and the hero already carries the closed notice. */}
+            {submOpen === true ? (
+              <div className="manifest-clock">
+                <span className="manifest-clock__label">{t('opencall.deadlineLabel')}</span>
+                <Countdown />
+              </div>
+            ) : null}
           </div>
 
         </div>
