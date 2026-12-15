@@ -993,7 +993,7 @@ input, textarea, select { font-family: inherit; }
 .faq-q {
   width: 100%; background: none; border: none; cursor: pointer;
   display: flex; align-items: center; justify-content: space-between; gap: 32px;
-  padding: 26px 4px; text-align: left;
+  padding: 26px 0; text-align: left;
   font-family: var(--font-display); font-weight: 400;
   font-size: clamp(1.15rem, 2vw, 1.45rem);
   color: var(--fg); letter-spacing: -0.01em; transition: color 0.3s;
@@ -1025,7 +1025,7 @@ input, textarea, select { font-family: inherit; }
 .faq-a-inner { overflow: hidden; }
 .faq-a-inner p {
   color: rgba(var(--fg-rgb), 0.72); font-size: 1.02rem;
-  line-height: 1.7; padding: 0 4px 28px; max-width: 720px; margin: 0;
+  line-height: 1.7; padding: 0 0 28px; max-width: 720px; margin: 0;
 }
 
 /* ─── Mobile Menu ─── */
