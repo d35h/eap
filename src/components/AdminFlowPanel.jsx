@@ -197,7 +197,7 @@ export default function AdminFlowPanel({ cycle, applications, reviewsByApp, juro
         <div className="admin-row">
           <div className="admin-row__label">
             <span className="admin-row__desc">
-              {phase === 'submissions' && 'Художники подают заявки. Когда приём закончится — остановите его, чтобы начать оценку жюри.'}
+              {phase === 'submissions' && 'Художники подают заявки. Когда приём закончится, остановите его, чтобы начать оценку жюри.'}
               {phase === 'evaluation' && (tourOpen
                 ? (quorumMet
                   ? `Все жюри оценили заявки тура ${activeTour}. Завершите оценку, чтобы перейти к отбору.`

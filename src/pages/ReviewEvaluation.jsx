@@ -182,7 +182,7 @@ export default function ReviewEvaluation() {
           <div className="scorecard">
             {!locked && (
               <p className="scorecard__lead">
-                Оцените работу по двум критериям — поставьте оценку от 1 до {MAX_RATING}
+                Оцените работу по двум критериям: поставьте оценку от 1 до {MAX_RATING}
                 и напишите развёрнутый комментарий (не короче {MIN_REVIEW_CHARS} символов).
               </p>
             )}

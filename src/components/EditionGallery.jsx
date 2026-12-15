@@ -54,7 +54,7 @@ export default function EditionGallery({ currentEdition, editionYears, onPick })
       </div>
     );
   }
-  if (editions.length === 0) return <p className="cycle-note" style={{ marginTop: 20 }}>Архив пуст — это первый цикл.</p>;
+  if (editions.length === 0) return <p className="cycle-note" style={{ marginTop: 20 }}>Архив пуст: это первый цикл.</p>;
 
   return (
     <div className="edition-gallery">

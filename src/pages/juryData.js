@@ -246,7 +246,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2012",
-                "title": "«Сергей Войцеховский — генерал двух армий»",
+                "title": "«Сергей Войцеховский, генерал двух армий»",
                 "note": "Национальный исторический музей Беларуси, Минск"
               },
               {
@@ -261,7 +261,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2018",
-                "title": "«Сергей Войцеховский — генерал двух армий»",
+                "title": "«Сергей Войцеховский, генерал двух армий»",
                 "note": "Музей истории Великой Отечественной войны, Минск"
               },
               {
@@ -320,7 +320,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2022–2023",
-                "title": "«Ожидание» — серия выставок женщин-художниц",
+                "title": "«Ожидание», серия выставок женщин-художниц",
                 "note": "Арт-центр Марка Шагала, Витебск"
               },
               {
@@ -622,7 +622,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2012",
-                "title": "“Sergei Wojciechowski — General of Two Armies”",
+                "title": "“Sergei Wojciechowski, General of Two Armies”",
                 "note": "National Historical Museum of Belarus, Minsk"
               },
               {
@@ -637,7 +637,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2018",
-                "title": "“Sergei Wojciechowski — General of Two Armies”",
+                "title": "“Sergei Wojciechowski, General of Two Armies”",
                 "note": "Museum of the History of the Great Patriotic War, Minsk"
               },
               {
@@ -696,7 +696,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2022–2023",
-                "title": "“Anticipation” — a series of exhibitions by women artists",
+                "title": "“Anticipation”, a series of exhibitions by women artists",
                 "note": "Marc Chagall Art Centre, Vitebsk"
               },
               {
@@ -998,7 +998,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2012",
-                "title": "«Сергей Войцеховский — екі армияның генералы»",
+                "title": "«Сергей Войцеховский, екі армияның генералы»",
                 "note": "Беларусь ұлттық тарих мұражайы, Минск"
               },
               {
@@ -1013,7 +1013,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2018",
-                "title": "«Сергей Войцеховский — екі армияның генералы»",
+                "title": "«Сергей Войцеховский, екі армияның генералы»",
                 "note": "Ұлы Отан соғысы тарихы мұражайы, Минск"
               },
               {
@@ -1072,7 +1072,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2022–2023",
-                "title": "«Ожидание» — әйел-суретшілер көрмелерінің топтамасы",
+                "title": "«Ожидание», әйел-суретшілер көрмелерінің топтамасы",
                 "note": "Марк Шагал арт-орталығы, Витебск"
               },
               {
@@ -1374,7 +1374,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2012",
-                "title": "《谢尔盖·沃伊采霍夫斯基——两军之将》",
+                "title": "《谢尔盖·沃伊采霍夫斯基，两军之将》",
                 "note": "白俄罗斯国家历史博物馆，明斯克"
               },
               {
@@ -1389,7 +1389,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2018",
-                "title": "《谢尔盖·沃伊采霍夫斯基——两军之将》",
+                "title": "《谢尔盖·沃伊采霍夫斯基，两军之将》",
                 "note": "卫国战争历史博物馆，明斯克"
               },
               {
@@ -1448,7 +1448,7 @@ export const JURY_CONTENT = {
               },
               {
                 "year": "2022–2023",
-                "title": "《等待》——女性艺术家系列展",
+                "title": "《等待》，女性艺术家系列展",
                 "note": "马克·夏加尔艺术中心，维捷布斯克"
               },
               {

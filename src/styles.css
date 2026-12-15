@@ -24,6 +24,17 @@
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 }
 
+/* Kazakh uses letters (ұ қ ғ ң ө ү һ і) that our display serif (Cormorant
+   Garamond) and our mono (JetBrains Mono) don't carry. Those glyphs fell back
+   to a mismatched system font and looked broken mid-word. Inter covers the
+   full Kazakh alphabet and is already loaded, so for Kazakh (<html lang="kk">)
+   we render display and mono text in Inter too - every word stays in one
+   coherent typeface. Other languages keep the serif + mono pairing. */
+:root:lang(kk) {
+  --font-display: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 /* Offset anchor scrolling so the fixed header doesn't cover/cut section content */

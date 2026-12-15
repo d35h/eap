@@ -47,7 +47,7 @@ export default function JuryManager() {
   // Why a letter did not go out, in words an admin can act on. "Не удалось"
   // alone sent us hunting through Netlify logs for an unverified sending domain.
   const undelivered = (d) => (d.code === 'no_transport'
-    ? 'Почта не настроена — письмо не отправлено.'
+    ? 'Почта не настроена, письмо не отправлено.'
     : `Письмо не доставлено${d.provider ? ` (Resend ${d.provider}${d.code ? `: ${d.code}` : ''})` : ''}. Проверьте домен отправителя в Resend.`);
 
   const invite = async (e) => {
@@ -65,7 +65,7 @@ export default function JuryManager() {
       } else if (d.status === 'undelivered') {
         // The account exists now; only the letter failed. Say both, so the
         // admin retries with "Сбросить пароль" instead of inviting again.
-        setMsg({ type: 'err', text: `${undelivered(d)} Аккаунт создан — повторите отправку кнопкой «Сбросить пароль».` });
+        setMsg({ type: 'err', text: `${undelivered(d)} Аккаунт создан, повторите отправку кнопкой «Сбросить пароль».` });
         setRefresh((r) => r + 1);
       } else {
         setMsg({ type: 'err', text: 'Не удалось отправить приглашение.' });
@@ -110,7 +110,7 @@ export default function JuryManager() {
       ) : jurors.length === 0 ? (
         <div className="empty-state">
           <p className="empty-state__title">В жюри пока никого нет</p>
-          <p className="empty-state__sub">Пригласите первого члена жюри ниже — он получит письмо со ссылкой для входа.</p>
+          <p className="empty-state__sub">Пригласите первого члена жюри ниже, он получит письмо со ссылкой для входа.</p>
         </div>
       ) : (
         <div className="jurors-list">
