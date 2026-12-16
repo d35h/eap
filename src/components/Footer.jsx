@@ -73,7 +73,7 @@ export default function Footer() {
             <h5>{t('footer.connectHead')}</h5>
             <ul>
               <li><a onClick={() => goToSection('contact')}>{t('nav.contact')}</a></li>
-              <li><a href="mailto:info@eap.art">info@eap.art</a></li>
+              <li><a href="mailto:info@eurasiaartplatform.com">info@eurasiaartplatform.com</a></li>
               <li><a href="https://www.instagram.com/eurasia_art_platform/" target="_blank" rel="noreferrer">Instagram</a></li>
             </ul>
           </div>

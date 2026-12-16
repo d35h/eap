@@ -253,7 +253,7 @@ function ContactBlock() {
   const shown = (k) => (touched[k] || status === 'validation' ? errors[k] : null);
 
   // Everything they typed, ready to send by hand if the relay is down.
-  const mailtoHref = `mailto:info@eap.art?subject=${encodeURIComponent(form.subject || 'EAP')}`
+  const mailtoHref = `mailto:info@eurasiaartplatform.com?subject=${encodeURIComponent(form.subject || 'EAP')}`
     + `&body=${encodeURIComponent(`${form.message}\n\n— ${form.name}${form.email ? ` <${form.email}>` : ''}`)}`;
 
   const submit = async (e) => {

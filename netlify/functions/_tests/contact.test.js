@@ -12,7 +12,7 @@ describe('handleContact', () => {
     expect(res.statusCode).toBe(200);
     expect(send).toHaveBeenCalledTimes(1);
     const body = JSON.parse(send.mock.calls[0][1].body);
-    expect(body.to).toEqual(['info@eap.art']);
+    expect(body.to).toEqual(['info@eurasiaartplatform.com']);
     // Replying to the notification must reach the sender, not the platform.
     expect(body.reply_to).toBe('maria@example.com');
     expect(body.text).toContain('Hello');

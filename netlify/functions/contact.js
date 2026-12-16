@@ -8,7 +8,10 @@ import { json } from './_lib/json.js';
 // the provider is not configured or the call fails, it says so and the form
 // offers the address directly.
 
-const TO = process.env.CONTACT_TO || 'info@eap.art';
+// The default used to be info@eap.art, a domain nobody ever registered: every
+// message went to an address with no mail server behind it while the sender
+// was told it had arrived. eurasiaartplatform.com has real mail (Zoho).
+const TO = process.env.CONTACT_TO || 'info@eurasiaartplatform.com';
 const FROM = process.env.CONTACT_FROM || 'Eurasia Art Platform <noreply@eurasiaartplatform.com>';
 
 const clean = (v, max) => String(v ?? '').trim().slice(0, max);
