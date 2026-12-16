@@ -36,5 +36,8 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <!-- Cloudflare Web Analytics: no cookies; it follows route changes in the
+         SPA by itself, so every page counts, not only the first load. -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "bc3756f8384e41e4ae98783fbe53983b"}'></script>
   </body>
 </html>
