@@ -247,9 +247,14 @@ export default function Apply() {
       <div className="apply-page">
         <div className="container">
           <div className="success-screen">
-            <h2>{t('apply.closedTitle')}</h2>
-            <p>{t('apply.closedDesc')}</p>
-            <Link to="/" className="btn-ink">{t('apply.successBack')}</Link>
+            {/* Same layout as the final screen after a submission: one large
+                line, the reason, and the underlined way back. */}
+            <h2 className="success-title">{t('apply.closedTitle')}</h2>
+            <p className="success-desc">{t('apply.closedDesc')}</p>
+            <Link to="/" className="success-back">
+              <span>{t('apply.successBack')}</span>
+              <span aria-hidden="true">&#10230;</span>
+            </Link>
           </div>
         </div>
       </div>
