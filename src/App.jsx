@@ -21,7 +21,6 @@ import ApplicationDetail from './pages/ApplicationDetail.jsx';
 import Jurors from './pages/Jurors.jsx';
 import { takeAuthCallbackRoute } from './lib/authCallback.js';
 import { supabase } from './lib/supabase.js';
-import { trackPageview } from './lib/metrica.js';
 
 // The light scheme covers the whole product now, cabinet included: signing in
 // used to drop you into the old dark theme mid-session, which read as a
@@ -94,23 +93,12 @@ function AuthCallbackRedirect() {
   return null;
 }
 
-// One Metrica hit per page the visitor actually sees. Keyed on path + query;
-// a hash-only jump within a page is not a new page.
-function MetricaPageviews() {
-  const { pathname, search } = useLocation();
-  useEffect(() => {
-    trackPageview(window.location.origin + pathname + search);
-  }, [pathname, search]);
-  return null;
-}
-
 export default function App() {
   return (
     <>
       <AuthCallbackRedirect />
       <PaperScheme />
       <ScrollToTop />
-      <MetricaPageviews />
       <VersionWatcher />
       <Header />
       <div className="page-body">
