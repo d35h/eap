@@ -5025,3 +5025,24 @@ input, textarea, select { font-family: inherit; }
   text-underline-offset: 3px; text-decoration-thickness: 1px; white-space: nowrap;
 }
 :root.paper .cx__mailto:hover { opacity: 0.7; }
+
+/* Applications closed. One message and one way out, so the block stands in
+   the middle of the screen, both ways, like the centred call-to-action box
+   that closes /process: label, heading, reason, the black button. The base
+   success screen is set from the left margin; this one is not. */
+:root.paper .apply-closed {
+  max-width: 56rem; margin: 0 auto; padding: 0;
+  min-height: calc(100vh - 208px);  /* .apply-page padding: 108 + 100 */
+  min-height: calc(100svh - 208px);
+  justify-content: center; align-items: center; text-align: center;
+}
+:root.paper .apply-closed > * { align-self: center; }
+:root.paper .apply-closed .eyebrow { margin-bottom: 18px; }
+:root.paper .apply-closed .success-title { margin-bottom: 22px; text-wrap: balance; }
+:root.paper .apply-closed .success-desc { margin: 0 auto 40px; max-width: 44ch; text-wrap: balance; }
+@media (max-width: 640px) {
+  :root.paper .apply-closed {
+    min-height: calc(100vh - 164px);  /* 92 + 72 */
+    min-height: calc(100svh - 164px);
+  }
+}

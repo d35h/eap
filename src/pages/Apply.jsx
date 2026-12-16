@@ -246,15 +246,13 @@ export default function Apply() {
     return (
       <div className="apply-page">
         <div className="container">
-          <div className="success-screen">
-            {/* Same layout as the final screen after a submission: one large
-                line, the reason, and the underlined way back. */}
-            <h2 className="success-title">{t('apply.closedTitle')}</h2>
+          <div className="success-screen apply-closed">
+            {/* One message and one way out, centred on the screen: the small
+                label, the heading, the reason, the site's black button. */}
+            <span className="eyebrow">{t('apply.eyebrow')}</span>
+            <h1 className="success-title">{t('apply.closedTitle')}</h1>
             <p className="success-desc">{t('apply.closedDesc')}</p>
-            <Link to="/" className="success-back">
-              <span>{t('apply.successBack')}</span>
-              <span aria-hidden="true">&#10230;</span>
-            </Link>
+            <OrganicCta to="/">{t('apply.successBack')}</OrganicCta>
           </div>
         </div>
       </div>
