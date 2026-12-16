@@ -32,6 +32,25 @@
     <meta property="og:image:alt" content="Eurasia Art Platform · Open Call" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://eurasiaartplatform.com/og-image.jpg?v=7" />
+
+    <!-- Yandex Metrica. Production host only, so local dev and deploy
+         previews do not pollute the numbers.
+         - defer: true - this is a single-page app, so the first load is the
+           only real page load; src/lib/metrica.js sends one hit per page the
+           visitor sees, the first included.
+         - webvisor: false - session recording would capture the cabinet, where
+           applications, scores and personal data are on screen. -->
+    <script>
+      if (location.hostname === 'eurasiaartplatform.com') {
+        (function(m,e,t,r,i,k,a){
+          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+          m[i].l=1*new Date();
+          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115151540', 'ym');
+        ym(115151540, 'init', { defer: true, webvisor: false, clickmap: true, trackLinks: true, accurateTrackBounce: true });
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
