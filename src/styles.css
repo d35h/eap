@@ -5046,3 +5046,30 @@ input, textarea, select { font-family: inherit; }
     min-height: calc(100svh - 164px);
   }
 }
+
+/* ─── Manifest as a spread (applications closed) ───
+   With no clock beside it the statement filled the left half and left the
+   right one empty. Closed, it is set as a spread instead: the heading in a
+   column of its own, holding its place while the text runs beside it, the
+   text on a reading measure in the wider column. The words are unchanged. */
+:root.paper .manifest-lede--spread .manifest-text {
+  max-width: none;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: clamp(48px, 7vw, 128px);
+  align-items: start;
+}
+:root.paper .manifest-lede--spread .manifest-head {
+  position: sticky; top: 120px;
+}
+:root.paper .manifest-lede--spread .manifest-head h2 { margin-bottom: 0; max-width: 12ch; }
+/* The text starts level with the heading's first line, not the label. */
+:root.paper .manifest-lede--spread .manifest-body {
+  max-width: 60ch; padding-top: calc(0.68rem * 1.6 + 14px);
+}
+@media (max-width: 900px) {
+  :root.paper .manifest-lede--spread .manifest-text { display: block; }
+  :root.paper .manifest-lede--spread .manifest-head { position: static; }
+  :root.paper .manifest-lede--spread .manifest-head h2 { margin-bottom: 20px; max-width: none; }
+  :root.paper .manifest-lede--spread .manifest-body { padding-top: 0; max-width: none; }
+}

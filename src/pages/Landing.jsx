@@ -56,20 +56,28 @@ export default function Landing() {
       {/* MANIFEST */}
       <section className="block manifest">
         <div className="container">
-          <div className="manifest-lede">
+          {/* While the call is open the clock stands beside the statement.
+              Closed, there is no clock, and the statement alone in the left
+              half left the right half empty: it becomes a spread instead, the
+              heading in its own column and the text running beside it. */}
+          <div className={`manifest-lede${submOpen === false ? ' manifest-lede--spread' : ''}`}>
           <div className="manifest-text">
-            <span className="eyebrow">{t('manifest.eyebrow')}</span>
-            <h2>
-              {t('manifest.titlePart1')}
-              <em>{t('manifest.titleEm')}</em>
-            </h2>
-            <p>
-              {t('manifest.p1Start')}<em>{t('manifest.p1Em')}</em>{t('manifest.p1Rest')}
-            </p>
-            <p>{t('manifest.p2')}</p>
-            <p>{t('manifest.p3')}</p>
-            <p>{t('manifest.p4')}</p>
-            <p>{t('manifest.p5')}</p>
+            <div className="manifest-head">
+              <span className="eyebrow">{t('manifest.eyebrow')}</span>
+              <h2>
+                {t('manifest.titlePart1')}
+                <em>{t('manifest.titleEm')}</em>
+              </h2>
+            </div>
+            <div className="manifest-body">
+              <p>
+                {t('manifest.p1Start')}<em>{t('manifest.p1Em')}</em>{t('manifest.p1Rest')}
+              </p>
+              <p>{t('manifest.p2')}</p>
+              <p>{t('manifest.p3')}</p>
+              <p>{t('manifest.p4')}</p>
+              <p>{t('manifest.p5')}</p>
+            </div>
           </div>
 
             {/* The clock sits beside the statement, where the run of words used
